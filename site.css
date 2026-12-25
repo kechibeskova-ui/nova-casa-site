@@ -15,7 +15,7 @@ COLOUR and TYPE: Navy #192E42, Ivory, Stone, Taupe, Bronze; Cormorant Garamond +
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;min-width:1200px}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.005em;text-wrap:balance}
 h1{font-size:60px;line-height:1.04}

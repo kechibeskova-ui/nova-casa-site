@@ -1,0 +1,20 @@
+{
+ "name": "Nova Casa",
+ "short_name": "Nova Casa",
+ "start_url": "./",
+ "display": "browser",
+ "background_color": "#F5F2ED",
+ "theme_color": "#192E42",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
